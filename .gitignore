@@ -1,0 +1,28 @@
+# Node dependencies
+node_modules/
+
+# Next.js build output (if you ever use it)
+.next/
+
+# Production builds
+dist/
+build/
+
+# Environment variables (never push these)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+*.log
+
+# VS Code settings
+.vscode/
+
+# OS system files
+.DS_Store
+Thumbs.db
+
+*.exe
